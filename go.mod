@@ -9,7 +9,7 @@ tool (
 
 require (
 	charm.land/log/v2 v2.0.1
-	github.com/open-spaced-repetition/go-fsrs/v4 v4.0.0
+	github.com/open-spaced-repetition/go-fsrs/v4 v4.1.0
 	github.com/spf13/cobra v1.10.2
 	github.com/stretchr/testify v1.12.1
 	modernc.org/sqlite v1.64.0
